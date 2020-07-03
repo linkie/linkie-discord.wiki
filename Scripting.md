@@ -19,3 +19,11 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `id`: String << The id of the channel
 - `mention`: String << A mention of the channel
 - `getMessage(id)`: Message
+
+### User
+- `username`: String << The username of the user
+- `discriminator`: String << The discriminator of the user
+- `discriminatedName`: String << The discriminatedName of the user, for example, ApplePie#9999
+- `mention`: String << A mention of the user
+- `id`: String << The id of the user
+- `isBot`: Boolean
