@@ -1,8 +1,8 @@
 Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it looks like js, sounds like js, and even tastes like js!
 
 ### Base Contexts
-- `math`: Math
-- `system`: System
+- `math`: Math **\*DEPRECATED\*: directly use the methods**
+- `system`: System **\*DEPRECATED\*: directly use the methods**
 - `typeof(obj)`: String << The type of the object
 - `number(string)`: Double << Returns the number from a string
 - `range(max)`: Array << Returns an array of ints from 0 (inclusive) to max (exclusive)
@@ -10,6 +10,8 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `equals(obj1, obj2)`: Boolean
 - `deepEquals(obj1, obj2)`: Boolean
 - `copy(obj)`: Object
+- `currentTimeMillis()`: Double
+- `nanoTime()`: Double
 - `random()`: Double << Random double from 0-1
 - `sqrt(number)`: Double
 - `floor(number)`: Double << Round down
@@ -28,7 +30,7 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `message`: Message << The message triggering this evaluation
 - `channel`: Channel << The channel that the message is in
 
-### Math
+### Math **\*DEPRECATED\*: directly use the methods**
 - `random()`: Double << Random double from 0-1
 - `sqrt(number)`: Double
 - `floor(number)`: Double << Round down
@@ -43,7 +45,7 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `any(boolean...)`: Boolean
 - `all(boolean...)`: Boolean
 
-### System
+### System **\*DEPRECATED\*: directly use the methods**
 - `currentTimeMillis()`: Double
 - `nanoTime()`: Double
 
