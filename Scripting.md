@@ -30,25 +30,6 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `message`: Message << The message triggering this evaluation
 - `channel`: Channel << The channel that the message is in
 
-### Math **\*DEPRECATED\*: directly use the methods**
-- `random()`: Double << Random double from 0-1
-- `sqrt(number)`: Double
-- `floor(number)`: Double << Round down
-- `ceil(number)`: Double << Round up
-- `pow(base, component)`: Double
-- `abs(number)`: Double
-- `sin(number)`: Double
-- `cos(number)`: Double
-- `tan(number)`: Double
-- `min(number...)`: Double
-- `max(number...)`: Double
-- `any(boolean...)`: Boolean
-- `all(boolean...)`: Boolean
-
-### System **\*DEPRECATED\*: directly use the methods**
-- `currentTimeMillis()`: Double
-- `nanoTime()`: Double
-
 ### Message
 - `delete()`: Undefined << Deletes the message
 - `author`: User / Undefined << Author of the message, undefined if the author no longer exists
@@ -71,3 +52,22 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `mention`: String << A mention of the user
 - `id`: String << The id of the user
 - `isBot`: Boolean
+
+### Math **\*DEPRECATED\*: directly use the methods**
+- `random()`: Double << Random double from 0-1
+- `sqrt(number)`: Double
+- `floor(number)`: Double << Round down
+- `ceil(number)`: Double << Round up
+- `pow(base, component)`: Double
+- `abs(number)`: Double
+- `sin(number)`: Double
+- `cos(number)`: Double
+- `tan(number)`: Double
+- `min(number...)`: Double
+- `max(number...)`: Double
+- `any(boolean...)`: Boolean
+- `all(boolean...)`: Boolean
+
+### System **\*DEPRECATED\*: directly use the methods**
+- `currentTimeMillis()`: Double
+- `nanoTime()`: Double
