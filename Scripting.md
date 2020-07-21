@@ -3,6 +3,26 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 ### Base Contexts
 - `math`: Math
 - `system`: System
+- `typeof(obj)`: String << The type of the object
+- `number(string)`: Double << Returns the number from a string
+- `range(max)`: Array << Returns an array of ints from 0 (inclusive) to max (exclusive)
+- `range(min, max)`: Array << Returns an array of ints from min (inclusive) to max (exclusive)
+- `equals(obj1, obj2)`: Boolean
+- `deepEquals(obj1, obj2)`: Boolean
+- `copy(obj)`: Object
+- `random()`: Double << Random double from 0-1
+- `sqrt(number)`: Double
+- `floor(number)`: Double << Round down
+- `ceil(number)`: Double << Round up
+- `pow(base, component)`: Double
+- `abs(number)`: Double
+- `sin(number)`: Double
+- `cos(number)`: Double
+- `tan(number)`: Double
+- `min(number...)`: Double
+- `max(number...)`: Double
+- `any(boolean...)`: Boolean
+- `all(boolean...)`: Boolean
 
 ### Contexts via `!eval`
 - `message`: Message << The message triggering this evaluation
