@@ -16,6 +16,8 @@ Server Rules are configs for Linkie for a server. You need `ADMINISTRATOR` permi
 ```
 
 ### List of Server Rules
+- `prefix` >> Command Prefix of Linkie, defaulted `!`
+- `tricks.prefix` >> Tricks Prefix of Linkie, defaulted `!!`
 - `tricks.enabled` >> Whether tricks are enabled
 - `mappings.whitelist` >> Whether certain mappings are blacklisted, this takes priority against the blacklist. Separate the mappings namespace with a comma.
 - `mappings.blacklist` >> Whether certain mappings are blacklisted, this has no effect if blacklist is set. Separate the mappings namespace with a comma.
