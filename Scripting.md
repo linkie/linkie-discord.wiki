@@ -1,4 +1,4 @@
-Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it looks like js, sounds like js, and even tastes like js!
+Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripting, it is ECMAScript 2020 compliant.
 
 ### Base Contexts
 - `math`: Math **\*DEPRECATED\*: directly use the methods**
@@ -58,7 +58,7 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `joinTime`: Time / Undefined (If not in guild)
 - `premiumTime`: Time / Undefined (If not in guild)
 - `displayName`: String << The username / nickname of the user
-- `presence`: Presence / Undefined (If not in guild)
+- `getPresence()`: Presence / Undefined (If not in guild)
 - `currentPartySize`: Number / Undefined
 
 ### Presence
