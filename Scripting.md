@@ -52,6 +52,25 @@ Linkie uses [PESL](https://github.com/jearmstrong21/PESL) for scripting, it look
 - `mention`: String << A mention of the user
 - `id`: String << The id of the user
 - `isBot`: Boolean
+- `avatarUrl`: Boolean
+- `animatedAvatar`: Boolean
+- `nickname`: String / Undefined (If not in guild)
+- `joinTime`: Time / Undefined (If not in guild)
+- `premiumTime`: Time / Undefined (If not in guild)
+- `displayName`: String << The username / nickname of the user
+- `presence`: Presence / Undefined (If not in guild)
+- `currentPartySize`: Number / Undefined
+
+### Presence
+- `status`: String << The status of the user, could be `online`, `dnd`, `idle`, `invisible`, `offline`.
+- `activity`: Activity / Undefined
+
+### Activity
+- `createdAt`: Time
+- `name`: String
+- `type`: String << The type of the activity, could be `playing`, `streaming`, `listening`, `watching`, `custom`.
+- `details`: String / Undefined
+- `applicationId`: String / Undefined
 
 ### Math **\*DEPRECATED\*: directly use the methods**
 - `random()`: Double << Random double from 0-1
