@@ -2,17 +2,17 @@ Server Rules are configs for Linkie for a server. You need `ADMINISTRATOR` permi
 
 ### Setting a value for a server rule.
 ```
-!value-set <property> <value>
+!value set <property> <value>
 ```
 
 ### Getting the current value for a server rule.
 ```
-!value-get <property>
+!value get <property>
 ```
 
 ### Listing all the server rules
 ```
-!value-list
+!value list
 ```
 
 ### List of Server Rules
