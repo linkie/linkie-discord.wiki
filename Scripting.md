@@ -27,6 +27,7 @@ Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripti
 - `all(boolean...)`: Boolean
 
 ### Contexts via `!eval`
+- `args`: String Array
 - `message`: Message << The message triggering this evaluation
 - `channel`: Channel << The channel that the message is in
 
@@ -37,6 +38,12 @@ Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripti
 - `edit(content)`: Message << Edits the message and returns the new message
 - `editAsEmbed(title, content)`: Message << Edits the message as embed and returns the new message
 - `editAsEmbed(content)`: Message << Edits the message as embed and returns the new message
+- `timestamp`: Instant
+- `mentionsEveryone`: Boolean
+- `isPinned`: Boolean
+- `isTts`: Boolean
+- `channelId`: String
+- `guildId`: String / Undefined
 
 ### Channel
 - `sendEmbed(title, content)`: Message << Send an embedded message and returns the new message
@@ -55,8 +62,8 @@ Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripti
 - `avatarUrl`: Boolean
 - `animatedAvatar`: Boolean
 - `nickname`: String / Undefined (If not in guild)
-- `joinTime`: Time / Undefined (If not in guild)
-- `premiumTime`: Time / Undefined (If not in guild)
+- `joinTime`: Instant / Undefined (If not in guild)
+- `premiumTime`: Instant / Undefined (If not in guild)
 - `displayName`: String << The username / nickname of the user
 - `getPresence()`: Presence / Undefined (If not in guild)
 - `currentPartySize`: Number / Undefined
@@ -66,7 +73,7 @@ Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripti
 - `activity`: Activity / Undefined
 
 ### Activity
-- `createdAt`: Time
+- `createdAt`: Instant
 - `name`: String
 - `type`: String << The type of the activity, could be `playing`, `streaming`, `listening`, `watching`, `custom`.
 - `details`: String / Undefined
