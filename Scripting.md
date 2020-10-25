@@ -1,5 +1,10 @@
 Linkie uses [graaljs](https://github.com/graalvm/graaljs) for JavaScript scripting, it is ECMAScript 2020 compliant.
 
+## Example Scripts
+https://github.com/shedaniel/linkie-discord/tree/master/example-tricks
+
+## Contexts
+
 ### Base Contexts
 - `math`: Math **\*DEPRECATED\*: directly use the methods**
 - `system`: System **\*DEPRECATED\*: directly use the methods**
