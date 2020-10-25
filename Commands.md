@@ -54,8 +54,4 @@ More info at https://github.com/shedaniel/linkie-discord/wiki/Server-Rules
 
 ### Tricks
 - !eval >> Eval script
-- !trickadd >> Add trick
-- !trickremove >> Remove trick
-- !listtricks >> List tricks
-- !listalltricks >> List all tricks
-- !trickinfo >> Query trick info
+- !trick >> Tricks
