@@ -20,7 +20,7 @@ Query commands does **contains with ignore cases** (Unlike K9 here).
 
 Translating commands does **exact equals** and does not support class filtering as the result are usually short enough.
 
-**Linkie ranks the results according to relevance**, the most relevant result is on the top, which is why searching `Screen` will actually have `Screen` on the top, and not buried under it's implementations.
+**Linkie ranks the results according to relevance**, the most relevant result is on the top, which is why searching `Screen` will actually have `Screen` on the top, and not buried under its implementations.
 - !namespaces >> List all mappings namespaces
 - !c / !class >> Query Classes from any namespaces
 - !m / !method >> Query Methods from any namespaces
