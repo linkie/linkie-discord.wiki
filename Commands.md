@@ -8,6 +8,19 @@
 - !allaccesswidener >> Display the link to Everything Access Widener™
 
 ### Mappings Command
+Query commands are structured to allow **wildcards** and **class filters**.
+
+To find all fields in a class, one can do:
+```
+!<command> ClassName.*
+```
+Specifying wildcard on the class will do nothing, it is also possible to omit the class name filter and get every fields in existence.
+
+Query commands does **contains with ignore cases** (Unlike K9 here).
+
+Translating commands does **exact equals** and does not support class filtering as the result are usually short enough.
+
+**Linkie ranks the results according to relevance**, the most relevant result is on the top, which is why searching `Screen` will actually have `Screen` on the top, and not buried under it's implementations.
 - !namespaces >> List all mappings namespaces
 - !c / !class >> Query Classes from any namespaces
 - !m / !method >> Query Methods from any namespaces
