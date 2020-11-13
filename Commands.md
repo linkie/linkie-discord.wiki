@@ -1,3 +1,5 @@
+Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
+
 ### General Commands
 - !help / !commands >> Display the link to this page.
 - !about >> Display the link to the source and invite link.
