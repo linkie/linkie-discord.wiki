@@ -5,32 +5,6 @@ https://github.com/shedaniel/linkie-discord/tree/master/example-tricks
 
 ## Contexts
 
-### Base Contexts
-- `math`: Math **\*DEPRECATED\*: directly use the methods**
-- `system`: System **\*DEPRECATED\*: directly use the methods**
-- `typeof(obj)`: String << The type of the object
-- `number(string)`: Double << Returns the number from a string
-- `range(max)`: Array << Returns an array of ints from 0 (inclusive) to max (exclusive)
-- `range(min, max)`: Array << Returns an array of ints from min (inclusive) to max (exclusive)
-- `equals(obj1, obj2)`: Boolean
-- `deepEquals(obj1, obj2)`: Boolean
-- `copy(obj)`: Object
-- `currentTimeMillis()`: Double
-- `nanoTime()`: Double
-- `random()`: Double << Random double from 0-1
-- `sqrt(number)`: Double
-- `floor(number)`: Double << Round down
-- `ceil(number)`: Double << Round up
-- `pow(base, component)`: Double
-- `abs(number)`: Double
-- `sin(number)`: Double
-- `cos(number)`: Double
-- `tan(number)`: Double
-- `min(number...)`: Double
-- `max(number...)`: Double
-- `any(boolean...)`: Boolean
-- `all(boolean...)`: Boolean
-
 ### Contexts via `!eval`
 - `args`: String Array
 - `message`: Message << The message triggering this evaluation
@@ -83,22 +57,3 @@ https://github.com/shedaniel/linkie-discord/tree/master/example-tricks
 - `type`: String << The type of the activity, could be `playing`, `streaming`, `listening`, `watching`, `custom`.
 - `details`: String / Undefined
 - `applicationId`: String / Undefined
-
-### Math **\*DEPRECATED\*: directly use the methods**
-- `random()`: Double << Random double from 0-1
-- `sqrt(number)`: Double
-- `floor(number)`: Double << Round down
-- `ceil(number)`: Double << Round up
-- `pow(base, component)`: Double
-- `abs(number)`: Double
-- `sin(number)`: Double
-- `cos(number)`: Double
-- `tan(number)`: Double
-- `min(number...)`: Double
-- `max(number...)`: Double
-- `any(boolean...)`: Boolean
-- `all(boolean...)`: Boolean
-
-### System **\*DEPRECATED\*: directly use the methods**
-- `currentTimeMillis()`: Double
-- `nanoTime()`: Double
