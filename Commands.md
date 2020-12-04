@@ -30,18 +30,23 @@ Translating commands does **exact equals** and does not support class filtering 
 **Linkie ranks the results according to relevance**, the most relevant result is on the top, which is why searching `Screen` will actually have `Screen` on the top, and not buried under its implementations.
 
 - !namespaces **»** List all mappings namespaces
+- !mapping **»** Query Mappings from any namespaces
 - !c / !class **»** Query Classes from any namespaces
 - !m / !method **»** Query Methods from any namespaces
 - !f / !field **»** Query Fields from any namespaces
+- **!y / !yarn » Query Yarn Mappings**
 - !yc / !yarnc **»** Query Yarn Classes
 - !ym / !yarnm **»** Query Yarn Methods
 - !yf / !yarnf **»** Query Yarn Fields
+- **!mcp » Query MCP Mappings**
 - !mcpc **»** Query MCP Classes
 - !mcpm **»** Query MCP Methods
 - !mcpf **»** Query MCP Fields
+- **!mm / !mojmap » Query Mojang Mappings**
 - !mmc / !mojmapc **»** Query Mojang Classes
 - !mmm / !mojmapm **»** Query Mojang Methods
 - !mmf / !mojmapf **»** Query Mojang Fields
+- **!plasma » Query Plasma Mappings**
 - !plasmac **»** Query Plasma Classes
 - !plasmam **»** Query Plasma Methods
 - !plasmaf **»** Query Plasma Fields
