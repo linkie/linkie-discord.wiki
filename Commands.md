@@ -7,6 +7,7 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 
 ### Misc Commands
 
+- !fabric **»** Display fabric versions
 - !drama / !ftbdrama **»** FTB Drama Generator
 - !fdrama / !fabricdrama **»** Fabric Drama Generator
 - !allaccesswidener **»** Display the link to Everything Access Widener™
