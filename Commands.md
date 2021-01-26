@@ -47,6 +47,14 @@ Translating commands does **exact equals** and does not support class filtering 
 - !mmc / !mojmapc **»** Query Mojang Classes
 - !mmm / !mojmapm **»** Query Mojang Methods
 - !mmf / !mojmapf **»** Query Mojang Fields
+- **!ly » Query Legacy Yarn Mappings**
+- !lyc **»** Query Legacy Yarn Classes
+- !lym **»** Query Legacy Yarn Methods
+- !lyf **»** Query Legacy Yarn Fields
+- **!yarrn » Query Yarrn (Indev) Mappings**
+- !yrc **»** Query Yarrn (Indev) Classes
+- !yrm **»** Query Yarrn (Indev) Methods
+- !yrf **»** Query Yarrn (Indev) Fields
 - **!plasma » Query Plasma Mappings**
 - !plasmac **»** Query Plasma Classes
 - !plasmam **»** Query Plasma Methods
