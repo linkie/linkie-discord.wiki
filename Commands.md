@@ -11,6 +11,7 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 - !drama / !ftbdrama **»** FTB Drama Generator
 - !fdrama / !fabricdrama **»** Fabric Drama Generator
 - !allaccesswidener **»** Display the link to Everything Access Widener™
+- !google **»** Creates a [Let Me Google That](https://letmegooglethat.com/) link
 
 ### Mappings Command
 
