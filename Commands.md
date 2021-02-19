@@ -48,10 +48,10 @@ Translating commands does **exact equals** and does not support class filtering 
 - !mmc / !mojmapc **»** Query Mojang (Via Intermediary) Classes
 - !mmm / !mojmapm **»** Query Mojang (Via Intermediary) Methods
 - !mmf / !mojmapf **»** Query Mojang (Via Intermediary) Fields
-- **!mms / !mojmaps » Query Mojang (Via SRG/MCP) Mappings**
-- !mmsc / !mojmapsc **»** Query Mojang (Via SRG/MCP) Classes
-- !mmsm / !mojmapsm **»** Query Mojang (Via SRG/MCP) Methods
-- !mmsf / !mojmapsf **»** Query Mojang (Via SRG/MCP) Fields
+- **!mms / !mojmaps » Query Mojang (Via SRG / MCP) Mappings**
+- !mmsc / !mojmapsc **»** Query Mojang (Via SRG / MCP) Classes
+- !mmsm / !mojmapsm **»** Query Mojang (Via SRG / MCP) Methods
+- !mmsf / !mojmapsf **»** Query Mojang (Via SRG / MCP) Fields
 - **!ly » Query Legacy Yarn Mappings**
 - !lyc **»** Query Legacy Yarn Classes
 - !lym **»** Query Legacy Yarn Methods
