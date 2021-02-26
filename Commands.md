@@ -16,6 +16,8 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 
 ### Mappings Command
 
+![Mappings Structure](https://i.imgur.com/nrhWI8m.png)
+
 Query commands are structured to allow **wildcards** and **class filters**.
 
 To find all fields in a class, one can do:
