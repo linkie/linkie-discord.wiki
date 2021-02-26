@@ -116,8 +116,8 @@ More info at https://github.com/shedaniel/linkie-discord/wiki/Server-Rules
 ### Listeners
 
 - !listener list **»** List the currently added listeners
-- !listener listen <id> **»** Add Listener
-- !listener unlisten <id> **»** Remove Listener
+- !listener listen \<id> **»** Add Listener
+- !listener unlisten \<id> **»** Remove Listener
 
 **Available Listeners**
 - `minecraft` **»** Minecraft Versions (Manifest / JIRA)
