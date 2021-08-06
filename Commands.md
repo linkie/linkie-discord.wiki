@@ -125,16 +125,3 @@ More info at https://github.com/shedaniel/linkie-discord/wiki/Server-Rules
 
 - !eval **»** Eval script
 - !trick **»** Tricks
-
-### Listeners
-
-- !listener list **»** List the currently added listeners
-- !listener listen \<id> **»** Add Listener
-- !listener unlisten \<id> **»** Remove Listener
-
-**Available Listeners**
-- `minecraft` **»** Minecraft Versions (Manifest / JIRA)
-- `fabricmc` **»** FabricMC Versions (Intermediary / Installer / Loom / Loader / Yarn / API)
-- `architectury` **»** Architectury Versions (Plugin / Transformer / API / Loom)
-- `shedaniel` **»** shedaniel Versions (REI, Cloth Config / Cloth API)
-- `modmenu` **»** ModMenu Versions
