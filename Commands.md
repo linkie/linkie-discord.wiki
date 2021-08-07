@@ -18,19 +18,31 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 
 ![Mappings Structure](https://i.imgur.com/nrhWI8m.png)
 
+## Quick Tutorial for Mappings Commands
+### Namespaces
+- y (**Y**arn)
+- mm (**M**ojang **O**fficial)
+- mms (**M**ojang **O**fficial **S**rg)
+- mcp (**MCP**)
+- ly (**L**egacy **Y**arn)
+
+### Query Mappings
+- All Types: !**namespace**
+  - Example: `!y render` searches render in Yarn.
+- Classes Only: !**namespace**c
+  - Example: `!yc MinecraftClient` searches MinecraftClient classes in Yarn.
+- Fields Only: !**namespace**f
+- Methods Only: !**namespace**m
+
+## Detailed List of Mappings Commands
+
 Query commands are structured to allow **wildcards** and **class filters**.
 
-To find all fields in a class, one can do:
+To find all fields in a class, you can do:
 
 ```
 !<command> ClassName.*
 ```
-
-Specifying wildcard on the class will not do anything, it is also possible to omit the class name filter and get every member in possible.
-
-Query commands do **contains case in-sensitive** (Unlike K9 here).
-
-**Linkie ranks the results according to relevance**, the most relevant result is on the top, which is why searching `Screen` will actually have `Screen` on the top, and not buried under its implementations.
 
 - !namespaces **»** List all mappings namespaces
 - !mapping **»** Query Mappings from any namespaces
