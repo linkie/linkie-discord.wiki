@@ -21,8 +21,8 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 ## Quick Tutorial for Mappings Commands
 ### Namespaces
 - y (**Y**arn)
-- mm (**M**ojang **O**fficial)
-- mms (**M**ojang **O**fficial **S**rg)
+- mm (**M**ojang **M**appings)
+- mms (**M**ojang **M**appings **S**rg)
 - mcp (**MCP**)
 - ly (**L**egacy **Y**arn)
 
@@ -34,7 +34,16 @@ Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
 - Fields Only: !**namespace**f
 - Methods Only: !**namespace**m
 
-## Detailed List of Mappings Commands
+### Translate Mappings
+- All Types: !**sourcetarget**
+  - Example: `!ymm` -> Yarn to Mojang Mappings
+  - `!mcpmm` -> MCP to Mojang
+- Classes Only: !**sourcetarget**c
+- Fields Only: !**sourcetarget**f
+- Methods Only: !**sourcetarget**m
+
+<details>
+<summary>Detailed List of Mappings Commands</summary>
 
 Query commands are structured to allow **wildcards** and **class filters**.
 
@@ -128,6 +137,7 @@ To find all fields in a class, you can do:
 - !plasmac **»** Query Plasma Classes
 - !plasmam **»** Query Plasma Methods
 - !plasmaf **»** Query Plasma Fields
+</details>
 
 ### Server Rules
 
