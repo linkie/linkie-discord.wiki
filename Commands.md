@@ -1,4 +1,4 @@
-Linkie Offline? Check the [status page of Linkie](https://linkie.shedaniel.me/).
+Linkie Offline? Check the [status page of Linkie](https://stats.uptimerobot.com/LYDWofPEoX/).
 
 ## General Commands
 
