@@ -31,4 +31,4 @@ Server Rules are configs for Linkie for a server. You need `ADMINISTRATOR` permi
 - mcp
 - plasma
 - yarrn
-- legacy_yarn
+- legacy-yarn
