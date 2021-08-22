@@ -25,6 +25,7 @@ Linkie Offline? Check the [status page of Linkie](https://stats.uptimerobot.com/
 - mms (**M**ojang **M**appings **S**rg)
 - mcp (**MCP**)
 - ly (**L**egacy **Y**arn)
+- qh (**Q**uilt **H**ashed Mojang Mappings)
 
 ### Query Mappings
 - All Types: !**namespace**
