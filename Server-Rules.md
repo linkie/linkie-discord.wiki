@@ -26,5 +26,9 @@ Server Rules are configs for Linkie for a server. You need `ADMINISTRATOR` permi
 ### List of mappings namespaces
 - yarn
 - mojang
+- mojang_srg
+- mojang_hashed
 - mcp
 - plasma
+- yarrn
+- legacy_yarn
