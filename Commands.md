@@ -9,6 +9,7 @@ Linkie Offline? Check the [status page of Linkie](https://stats.uptimerobot.com/
 
 - !fabric **»** Display Fabric versions
 - !forge **»** Display Forge / MCP versions
+- !arch **»** Display Architectury versions
 - !drama / !ftbdrama **»** FTB Drama Generator
 - !fdrama / !fabricdrama **»** Fabric Drama Generator
 - !allaccesswidener **»** Display the link to Everything Access Widener™
